@@ -8,7 +8,9 @@ define sm = Character("Scarlet Mask", who_color = "#a83232")
 define narrator = Character(what_italic=True)
 define wk = Character("White Knight", who_color = "#FFFFFF")
 
+
 transform rightside:
+    zoom 0.25
     xalign 0.75
     yalign 1.0
 
@@ -34,7 +36,6 @@ label start:
     # replace it by adding a file named "eileen happy.png" to the images
     # directory.
 
-    show eileen happy at rightside
 
     # These display lines of dialogue.
 
@@ -51,6 +52,8 @@ label start:
     narrator "You've finally tracked down the leader of the organization, known only as Scarlet Mask, to this
     underground facility deep in the heart of the city."
 
+    show sm at rightside
+    
     narrator "After fighting your way through dozens of mooks, you finally come to what looks to be an audience
     chamber. Well, throne room would be more accurate, as on the dais in front of the huge array of computers
     there's a throne. Lounging on it is a girl your age."
