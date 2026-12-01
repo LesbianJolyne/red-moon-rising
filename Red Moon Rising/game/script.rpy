@@ -30,7 +30,7 @@ label start:
     # add a file (named either "bg room.png" or "bg room.jpg") to the
     # images directory to show it.
 
-    scene bg room
+    scene bg computer
 
     # This shows a character sprite. A placeholder is used, but you can
     # replace it by adding a file named "eileen happy.png" to the images
@@ -243,13 +243,37 @@ label start:
                 jump helpEpilogue
         
     label howNoArchitects:
-        sm "reasons"
+        sm "That's where you come in. I need you to distract them while I make my escape."
+        menu:
+            "Okay, I'll help you":
+
+                sm "Thank you. I'm glad my trust in you wasn't misplaced."
+
+                narrator "She holds out her hand to you. When you take it, she shakes it."
+
+                narrator "As you speak, the loading bar finishes its journey across the screen. Scarlet Mask goes to
+                the side of the room where there's some sort of elevator waiting to take her up to the surface."
+
+                narrator "As she climbs inside, she gives you one final wave, disappearing right as the Architects
+                burst into the room."
+
+                jump helpEpilogue
+
+            "You're delusional if you think I'm going to help you escape the consequences":
+
+                narrator "She sighs."
+
+                sm "I can at least say I tried."
+
+                narrator "She lunges toward you and you barely have time to block her first blow."
+
+                jump startTheFight
 
     label helpEpilogue:
         narrator "Thanks to you, Scarlet Mask is never found. The other members of the Red Masks are almost all
         apprehended, and those who scatter to the wind will never be able to come back to the city."
 
-        narrator "The corrupt officials of the city are prosecuted for their crimes thanks to the overwhelming evidence
+        narrator "The corrupt officials are prosecuted for their crimes thanks to the overwhelming evidence
         collected on them. The Architects, while unhappy that Scarlet Mask made her escape, do their due diligence in
         overseeing justice carried out."
 
@@ -262,7 +286,20 @@ label start:
         return
 
     label startTheFight:
-        narrator "fight sequence"
+        narrator "The two of you trade blows back and forth. Sometimes it seems like she has the upper hand, other
+        times you feel like you have it."
+
+        narrator "You can tell something from this exchange: It doesn't seem like Scarlet Mask has any physical
+        powers. She's certainly skilled at some kind of martial art because she's holding her own, but she lacks the
+        brute strength you have."
+
+        narrator "After a while of this, you have a choice to make."
+
+        menu:
+            "{i}Rush the console{/i}":
+
+            
+            "{i}Wait for an opening in her defenses{/i}"
         
 
     # This ends the game.
